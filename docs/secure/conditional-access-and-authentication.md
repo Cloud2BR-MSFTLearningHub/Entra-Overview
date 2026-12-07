@@ -14,6 +14,7 @@ Last updated: 2026-08-04
 
 - [Conditional Access overview](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
 - [Multifactor authentication overview](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-howitworks)
+- [Manage emergency access accounts](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access)
 
 </details>
 
@@ -29,7 +30,7 @@ identity, device, application, and risk signals.
 ## Control sequence
 
 1. Define authentication baseline.
-2. Require multifactor authentication (MFA (multifactor authentication)) for
+2. Require multifactor authentication (MFA) for
    high-value scenarios.
 3. Apply Conditional Access policy rings in report-only mode first.
 4. Enforce with staged rollout and monitored remediation.
@@ -38,7 +39,7 @@ identity, device, application, and risk signals.
 
 | Control type | Typical use |
 | --- | --- |
-| Grant controls | Require multifactor authentication (MFA (multifactor authentication)) or compliant device |
+| Grant controls | Require multifactor authentication (MFA) or compliant device |
 | Session controls | Restrict risky sessions and apply additional controls |
 | Location controls | Limit access by trusted or blocked network zones |
 | Risk controls | Require stronger controls for risky sign-in states |
@@ -47,5 +48,5 @@ identity, device, application, and risk signals.
 
 - [ ] Administrative users are protected first.
 - [ ] Legacy authentication pathways are identified and remediated.
-- [ ] Break-glass accounts are excluded and protected separately.
+- [ ] Maintain at least two cloud-only emergency access accounts, protected with phishing-resistant authentication methods distinct from normal administrators. Exclude them from policies that block or restrict sign-in, secure their credentials, monitor their use, and test them regularly.
 - [ ] Support team has remediation instructions for policy failures.

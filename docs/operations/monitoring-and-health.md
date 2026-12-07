@@ -13,6 +13,7 @@ Last updated: 2026-08-04
 <summary>References</summary>
 
 - [Monitoring and health overview](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/overview-monitoring-health)
+- [Microsoft Entra data retention](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/reference-reports-data-retention)
 
 </details>
 
@@ -39,6 +40,10 @@ and platform reliability.
 2. Define alerting thresholds for high-risk events.
 3. Track service and policy health indicators.
 4. Review trends and tune controls iteratively.
+
+Default audit and sign-in log retention is seven days for Entra ID Free and
+30 days for P1/P2. Configure supported export or archival before data expires
+when longer retention is required; upgrades do not restore expired records.
 
 ## Key indicators
 

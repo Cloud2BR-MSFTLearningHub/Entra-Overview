@@ -25,7 +25,7 @@ and support pathways.
 ## Baseline setup tasks
 
 1. Define administrative role boundaries and emergency access pathways.
-2. Create user and workload groups for policy targeting.
+2. Create user and device groups for applicable policy targeting; review workload identity targeting separately.
 3. Configure baseline authentication and conditional access templates.
 4. Integrate monitoring destinations for identity telemetry.
 5. Publish operating standards for approvals, changes, and incident response.

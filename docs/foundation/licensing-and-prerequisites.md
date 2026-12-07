@@ -26,10 +26,14 @@ rollout.
 
 | Capability | Typical license dependency |
 | --- | --- |
-| Conditional Access | Microsoft Entra identifier Plan 1 license (P1 (Plan 1)) |
-| Risk-based protections | Microsoft Entra identifier Plan 2 license (P2 (Plan 2)) |
-| Identity governance features | Microsoft Entra identifier governance licensing tier |
-| Privileged controls | Privileged identity management feature licensing |
+| Conditional Access | Microsoft Entra ID P1 or an eligible suite; workload and agent policies have separate licensing requirements |
+| Risk-based protections | Microsoft Entra ID P2 for applicable Identity Protection features |
+| Identity governance features | Microsoft Entra ID P2 or Microsoft Entra ID Governance, depending on the feature |
+| Privileged Identity Management (PIM) | Microsoft Entra ID P2 or Microsoft Entra ID Governance |
+
+These are planning examples, not a complete entitlement matrix. Check the
+[current licensing guidance](https://learn.microsoft.com/en-us/entra/fundamentals/licensing)
+for the feature, identity type, eligible suite, and users who require licenses.
 
 ## Technical prerequisites
 

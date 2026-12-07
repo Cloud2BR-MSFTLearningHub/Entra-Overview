@@ -24,7 +24,7 @@ resources through a consistent authentication and authorization framework.
 
 ![Hybrid identity scenario from Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity/hybrid/media/common-scenarios/scenario-1.png)
 
-*Source: [What is hybrid identity with Microsoft Entra identifier service?](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity).* 
+*Source: [What is hybrid identity with Microsoft Entra ID?](https://learn.microsoft.com/en-us/entra/identity/hybrid/whatis-hybrid-identity).*
 
 ## Design decisions
 

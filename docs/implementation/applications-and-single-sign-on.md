@@ -32,9 +32,8 @@ authorization behavior.
 
 ## Protocol considerations
 
-- Security assertion markup language (SAML (security assertion markup language)).
-- Open identifier connect (OIDC (open identifier connect)).
-- System for cross-domain identity management (SCIM (system for cross-domain identity management)).
+- Security Assertion Markup Language (SAML) and OpenID Connect (OIDC) for supported sign-in integrations.
+- System for Cross-domain Identity Management (SCIM) for supported user and group provisioning; SCIM is not an SSO protocol.
 
 ## Deployment sequence
 
